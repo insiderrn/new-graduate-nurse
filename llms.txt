@@ -4,7 +4,7 @@
 
 ## Pages
 
-- [New Graduate Nurse: A Simple Guide to Your First Job](https://new-graduate-nurse.pages.dev/): Job search, resume, interview and first months guide
+- [New Graduate Nurse: A Simple Guide to Your First Job](https://insiderrn.github.io/new-graduate-nurse/)
 
 ## Resources
 
