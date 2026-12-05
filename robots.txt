@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://new-graduate-nurse.pages.dev/sitemap.xml
