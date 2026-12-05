@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://new-graduate-nurse.pages.dev/sitemap.xml
+Sitemap: https://insiderrn.github.io/new-graduate-nurse/sitemap.xml
